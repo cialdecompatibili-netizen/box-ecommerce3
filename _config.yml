@@ -42,9 +42,9 @@ search: true
 
 # SEO globale
 author:
-  name: "Nome autore"
-  avatar: "/assets/images/autore-segnaposto.svg"
-  bio: "Scrivi qui una breve presentazione dell'autore o del sito: chi sei, di cosa ti occupi e come contattarti."
+  name: "Box Ricorrenti"
+  avatar: "/assets/images/favicon-192.png"
+  bio: "Box in abbonamento per casa, igiene, cucina, animali e ufficio: scegli un box o componi il tuo e ricevilo con la frequenza che preferisci."
   links:
     - label: "Contatti"
       icon: "fas fa-fw fa-envelope"
