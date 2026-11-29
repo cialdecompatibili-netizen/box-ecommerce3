@@ -205,7 +205,7 @@
       "categoria": "box-casa-pulita",
       "prezzo_centesimi": 1900,
       "descrizione": "Contiene: detersivo piatti, detersivo lavatrice, sgrassatore e spugne.",
-      "descrizione_completa": "Contiene: detersivo piatti, detersivo lavatrice, sgrassatore e spugne.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Il box base per tenere la casa pulita senza ricordarti ogni volta di ricomprare. Dentro trovi detersivo per i piatti, detersivo per la lavatrice, uno sgrassatore per la cucina e le spugne: i prodotti che si finiscono piu' spesso. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧽",
       "visibile": true,
@@ -213,7 +213,7 @@
         "en": {
           "nome": "Clean Home Box Basic",
           "descrizione": "Contains: dish soap, laundry detergent, degreaser and sponges.",
-          "descrizione_completa": "Contains: dish soap, laundry detergent, degreaser and sponges.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "The basic box to keep your home clean without having to remember to reorder. Inside you find dish soap, laundry detergent, a kitchen degreaser and sponges: the products that run out most often. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -223,16 +223,16 @@
       "nome": "Box Casa Pulita Plus",
       "categoria": "box-casa-pulita",
       "prezzo_centesimi": 3400,
-      "descrizione": "Contiene: tutto il Base piu' pastiglie lavastoviglie, anticalcare e panni in microfibra.",
-      "descrizione_completa": "Contiene: tutto il Base piu' pastiglie lavastoviglie, anticalcare e panni in microfibra.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione": "Contiene: tutto il Base piu' pastiglie lavastoviglie, anticalcare e panni multiuso.",
+      "descrizione_completa": "La versione completa per chi vuole la casa in ordine su tutti i fronti. Include tutto il box Base e in piu' le pastiglie per la lavastoviglie, l'anticalcare per bagno e cucina e i panni multiuso. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧽",
       "visibile": true,
       "tr": {
         "en": {
           "nome": "Clean Home Box Plus",
-          "descrizione": "Contains: everything in Basic plus dishwasher tablets, descaler and microfibre cloths.",
-          "descrizione_completa": "Contains: everything in Basic plus dishwasher tablets, descaler and microfibre cloths.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione": "Contains: everything in Basic plus dishwasher tablets, descaler and multi-purpose cloths.",
+          "descrizione_completa": "The complete version for anyone who wants the whole home covered. It includes everything in the Basic box plus dishwasher tablets, descaler for bathroom and kitchen and multi-purpose cloths. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -243,7 +243,7 @@
       "categoria": "box-carta-sacchetti",
       "prezzo_centesimi": 2400,
       "descrizione": "Contiene: carta igienica, rotoli cucina, fazzoletti e sacchetti spazzatura.",
-      "descrizione_completa": "Contiene: carta igienica, rotoli cucina, fazzoletti e sacchetti spazzatura.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Carta e sacchetti sono tra le cose che finiscono sempre sul piu' bello: con questo box non resti mai senza. Contiene carta igienica, rotoli cucina, fazzoletti e sacchetti per la spazzatura. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧻",
       "visibile": true,
@@ -251,7 +251,7 @@
         "en": {
           "nome": "Paper & Bags Box",
           "descrizione": "Contains: toilet paper, kitchen rolls, tissues and bin bags.",
-          "descrizione_completa": "Contains: toilet paper, kitchen rolls, tissues and bin bags.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "Paper and bags always seem to run out at the worst moment: with this box you never run short. It contains toilet paper, kitchen rolls, tissues and bin bags. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -262,7 +262,7 @@
       "categoria": "box-igiene",
       "prezzo_centesimi": 1800,
       "descrizione": "Contiene: sapone mani, bagnoschiuma, shampoo e dentifricio.",
-      "descrizione_completa": "Contiene: sapone mani, bagnoschiuma, shampoo e dentifricio.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Il necessario per l'igiene di ogni giorno, sempre in bagno. Contiene sapone per le mani, bagnoschiuma, shampoo e dentifricio. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧴",
       "visibile": true,
@@ -270,7 +270,7 @@
         "en": {
           "nome": "Personal Care Box Basic",
           "descrizione": "Contains: hand soap, shower gel, shampoo and toothpaste.",
-          "descrizione_completa": "Contains: hand soap, shower gel, shampoo and toothpaste.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "The essentials for daily hygiene, always in the bathroom. It contains hand soap, shower gel, shampoo and toothpaste. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -281,7 +281,7 @@
       "categoria": "box-igiene",
       "prezzo_centesimi": 3200,
       "descrizione": "Contiene: tutto il Base piu' deodorante, balsamo e spazzolini.",
-      "descrizione_completa": "Contiene: tutto il Base piu' deodorante, balsamo e spazzolini.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Il box Base con qualcosa in piu' per la cura quotidiana. Include sapone per le mani, bagnoschiuma, shampoo e dentifricio, piu' deodorante, balsamo e spazzolini da denti. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧴",
       "visibile": true,
@@ -289,7 +289,7 @@
         "en": {
           "nome": "Personal Care Box Plus",
           "descrizione": "Contains: everything in Basic plus deodorant, conditioner and toothbrushes.",
-          "descrizione_completa": "Contains: everything in Basic plus deodorant, conditioner and toothbrushes.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "The Basic box with a little extra for daily care. It includes hand soap, shower gel, shampoo and toothpaste, plus deodorant, conditioner and toothbrushes. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -300,7 +300,7 @@
       "categoria": "box-bimbo",
       "prezzo_centesimi": 3900,
       "descrizione": "Contiene: salviette, crema cambio, detergente bagnetto e cotone.",
-      "descrizione_completa": "Contiene: salviette, crema cambio, detergente bagnetto e cotone.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Per la cura dei piu' piccoli, con i prodotti che si usano ogni giorno. Contiene salviette, crema per il cambio, detergente per il bagnetto e cotone. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🍼",
       "visibile": true,
@@ -308,7 +308,7 @@
         "en": {
           "nome": "Baby Box",
           "descrizione": "Contains: wipes, nappy cream, bath wash and cotton pads.",
-          "descrizione_completa": "Contains: wipes, nappy cream, bath wash and cotton pads.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "For the care of little ones, with the products used every day. It contains wipes, nappy cream, bath wash and cotton pads. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -319,7 +319,7 @@
       "categoria": "box-animali",
       "prezzo_centesimi": 3500,
       "descrizione": "Contiene: cibo secco, snack, salviette e sacchetti igienici.",
-      "descrizione_completa": "Contiene: cibo secco, snack, salviette e sacchetti igienici.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Un box pensato per il tuo cane, con il necessario per le sue giornate. Contiene cibo secco, snack, salviette e sacchetti igienici per le passeggiate. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🐾",
       "visibile": true,
@@ -327,7 +327,7 @@
         "en": {
           "nome": "Dog Box",
           "descrizione": "Contains: dry food, treats, wipes and waste bags.",
-          "descrizione_completa": "Contains: dry food, treats, wipes and waste bags.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "A box designed for your dog, with what it needs day to day. It contains dry food, treats, wipes and waste bags for your walks. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -337,16 +337,16 @@
       "nome": "Box Gatto",
       "categoria": "box-animali",
       "prezzo_centesimi": 3200,
-      "descrizione": "Contiene: cibo secco o umido, snack e lettiera.",
-      "descrizione_completa": "Contiene: cibo secco o umido, snack e lettiera.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione": "Contiene: cibo secco o umido e snack per gatto.",
+      "descrizione_completa": "Un box pensato per il tuo gatto, con il cibo di ogni giorno e qualcosa di buono per premiarlo. Contiene cibo secco o umido e snack. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🐾",
       "visibile": true,
       "tr": {
         "en": {
           "nome": "Cat Box",
-          "descrizione": "Contains: dry or wet food, treats and cat litter.",
-          "descrizione_completa": "Contains: dry or wet food, treats and cat litter.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione": "Contains: dry or wet food and treats for cats.",
+          "descrizione_completa": "A box designed for your cat, with its everyday food and something tasty as a reward. It contains dry or wet food and treats. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -357,7 +357,7 @@
       "categoria": "box-caffe-colazione",
       "prezzo_centesimi": 2600,
       "descrizione": "Contiene: caffe' in grani o cialde, te', biscotti e zucchero.",
-      "descrizione_completa": "Contiene: caffe' in grani o cialde, te', biscotti e zucchero.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Per iniziare bene la giornata senza finire le scorte. Contiene caffe' in grani o in cialde, te', biscotti e zucchero. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "☕",
       "visibile": true,
@@ -365,7 +365,7 @@
         "en": {
           "nome": "Coffee & Breakfast Box",
           "descrizione": "Contains: coffee beans or pods, tea, biscuits and sugar.",
-          "descrizione_completa": "Contains: coffee beans or pods, tea, biscuits and sugar.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "To start the day well without running out of supplies. It contains coffee beans or pods, tea, biscuits and sugar. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -376,7 +376,7 @@
       "categoria": "box-frutta-essiccata",
       "prezzo_centesimi": 2200,
       "descrizione": "Contiene: mele, banana, mango e fragole essiccate, in buste sottovuoto.",
-      "descrizione_completa": "Contiene: mele, banana, mango e fragole essiccate, in buste sottovuoto.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Frutta essiccata da sgranocchiare a colazione o a merenda, in buste sottovuoto che la mantengono fresca piu' a lungo. Contiene mele, banana, mango e fragole essiccate. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🍎",
       "visibile": true,
@@ -384,7 +384,7 @@
         "en": {
           "nome": "Dried Fruit Box",
           "descrizione": "Contains: dried apple, banana, mango and strawberry in vacuum bags.",
-          "descrizione_completa": "Contains: dried apple, banana, mango and strawberry in vacuum bags.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "Dried fruit to enjoy at breakfast or as a snack, in vacuum bags that keep it fresh for longer. It contains dried apple, banana, mango and strawberry. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -395,7 +395,7 @@
       "categoria": "box-snack-secchi",
       "prezzo_centesimi": 2800,
       "descrizione": "Contiene: frutta secca, pomodori secchi e chips di verdure essiccate.",
-      "descrizione_completa": "Contiene: frutta secca, pomodori secchi e chips di verdure essiccate.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Snack secchi per lo spuntino di meta' giornata, da tenere in borsa, in ufficio o in dispensa. Contiene frutta secca, pomodori secchi e chips di verdure essiccate. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🥨",
       "visibile": true,
@@ -403,7 +403,7 @@
         "en": {
           "nome": "Dried Snacks Box",
           "descrizione": "Contains: nuts, dried tomatoes and dehydrated vegetable chips.",
-          "descrizione_completa": "Contains: nuts, dried tomatoes and dehydrated vegetable chips.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "Dried snacks for a mid-day bite, to keep in your bag, at the office or in the pantry. It contains nuts, dried tomatoes and dehydrated vegetable chips. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -414,7 +414,7 @@
       "categoria": "box-erbe-spezie",
       "prezzo_centesimi": 1800,
       "descrizione": "Contiene: erbe aromatiche, peperoncino e spezie essiccate, in buste sottovuoto.",
-      "descrizione_completa": "Contiene: erbe aromatiche, peperoncino e spezie essiccate, in buste sottovuoto.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Erbe e spezie essiccate per dare sapore ai piatti di ogni giorno, in buste sottovuoto che conservano meglio l'aroma. Contiene erbe aromatiche, peperoncino e spezie. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🌿",
       "visibile": true,
@@ -422,7 +422,7 @@
         "en": {
           "nome": "Herbs & Spices Box",
           "descrizione": "Contains: dried herbs, chilli and spices in vacuum bags.",
-          "descrizione_completa": "Contains: dried herbs, chilli and spices in vacuum bags.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "Dried herbs and spices to add flavour to everyday dishes, in vacuum bags that keep the aroma better. It contains aromatic herbs, chilli and spices. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -433,7 +433,7 @@
       "categoria": "box-dispensa-sottovuoto",
       "prezzo_centesimi": 3600,
       "descrizione": "Contiene: legumi, riso, farina e pasta in confezioni sottovuoto.",
-      "descrizione_completa": "Contiene: legumi, riso, farina e pasta in confezioni sottovuoto.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "La base della dispensa, in confezioni sottovuoto facili da conservare. Contiene legumi, riso, farina e pasta. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🥫",
       "visibile": true,
@@ -441,7 +441,7 @@
         "en": {
           "nome": "Vacuum-Packed Pantry Box",
           "descrizione": "Contains: pulses, rice, flour and pasta in vacuum packs.",
-          "descrizione_completa": "Contains: pulses, rice, flour and pasta in vacuum packs.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "The foundation of your pantry, in vacuum packs that are easy to store. It contains pulses, rice, flour and pasta. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -452,7 +452,7 @@
       "categoria": "box-tisane-zuppe",
       "prezzo_centesimi": 2100,
       "descrizione": "Contiene: miscele per tisane e verdure disidratate per zuppe.",
-      "descrizione_completa": "Contiene: miscele per tisane e verdure disidratate per zuppe.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Per le serate piu' fredde, tra una tisana calda e una zuppa fatta in casa. Contiene miscele per tisane e verdure disidratate per zuppe. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🍵",
       "visibile": true,
@@ -460,7 +460,7 @@
         "en": {
           "nome": "Herbal Tea & Soup Box",
           "descrizione": "Contains: herbal tea blends and dehydrated vegetables for soups.",
-          "descrizione_completa": "Contains: herbal tea blends and dehydrated vegetables for soups.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "For the colder evenings, between a hot herbal tea and a homemade soup. It contains herbal tea blends and dehydrated vegetables for soups. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -471,7 +471,7 @@
       "categoria": "box-ufficio",
       "prezzo_centesimi": 3900,
       "descrizione": "Contiene: carta A4, penne, caffe' e prodotti per la pulizia.",
-      "descrizione_completa": "Contiene: carta A4, penne, caffe' e prodotti per la pulizia.\nIn abbonamento: scegli la frequenza dopo l'ordine.\nContenuto e marchi indicativi, da confermare.",
+      "descrizione_completa": "Il necessario per lo studio o la piccola azienda, sempre rifornito. Contiene carta A4, penne, caffe' e prodotti per la pulizia. In abbonamento: scegli la frequenza dopo l'ordine e ricevi a casa i prodotti quando servono. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "📎",
       "visibile": true,
@@ -479,7 +479,7 @@
         "en": {
           "nome": "Office Box",
           "descrizione": "Contains: A4 paper, pens, coffee and cleaning products.",
-          "descrizione_completa": "Contains: A4 paper, pens, coffee and cleaning products.\nSubscription: pick the frequency after ordering.\nContents and brands are indicative and to be confirmed."
+          "descrizione_completa": "The essentials for your studio or small business, always restocked. It contains A4 paper, pens, coffee and cleaning products. On subscription: pick the frequency after ordering and get the products delivered when you need them. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -490,7 +490,7 @@
       "categoria": "singoli-casa",
       "prezzo_centesimi": 290,
       "descrizione": "Detersivo per piatti, flacone da 1 litro.",
-      "descrizione_completa": "Detersivo per piatti, flacone da 1 litro.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Detersivo per piatti in flacone da 1 litro, per lavare le stoviglie ogni giorno. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧺",
       "visibile": true,
@@ -498,7 +498,7 @@
         "en": {
           "nome": "Dish soap 1 L",
           "descrizione": "Dish soap, 1 litre bottle.",
-          "descrizione_completa": "Dish soap, 1 litre bottle.\nYou can add it to your custom box."
+          "descrizione_completa": "Dish soap in a 1 litre bottle, for washing dishes every day. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -509,7 +509,7 @@
       "categoria": "singoli-casa",
       "prezzo_centesimi": 690,
       "descrizione": "Detersivo liquido per lavatrice.",
-      "descrizione_completa": "Detersivo liquido per lavatrice.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Detersivo liquido per lavatrice, per i lavaggi di ogni giorno. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧺",
       "visibile": true,
@@ -517,7 +517,7 @@
         "en": {
           "nome": "Laundry detergent",
           "descrizione": "Liquid laundry detergent.",
-          "descrizione_completa": "Liquid laundry detergent.\nYou can add it to your custom box."
+          "descrizione_completa": "Liquid laundry detergent for everyday washes. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -528,7 +528,7 @@
       "categoria": "singoli-casa",
       "prezzo_centesimi": 490,
       "descrizione": "Confezione da 8 rotoli.",
-      "descrizione_completa": "Confezione da 8 rotoli.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Confezione da 8 rotoli di carta igienica, per non restare mai senza. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧺",
       "visibile": true,
@@ -536,7 +536,7 @@
         "en": {
           "nome": "Toilet paper 8 rolls",
           "descrizione": "Pack of 8 rolls.",
-          "descrizione_completa": "Pack of 8 rolls.\nYou can add it to your custom box."
+          "descrizione_completa": "Pack of 8 toilet paper rolls, so you never run out. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -547,7 +547,7 @@
       "categoria": "singoli-persona",
       "prezzo_centesimi": 250,
       "descrizione": "Sapone liquido per le mani.",
-      "descrizione_completa": "Sapone liquido per le mani.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Sapone liquido per le mani, da tenere in bagno e in cucina. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧴",
       "visibile": true,
@@ -555,7 +555,7 @@
         "en": {
           "nome": "Hand soap",
           "descrizione": "Liquid hand soap.",
-          "descrizione_completa": "Liquid hand soap.\nYou can add it to your custom box."
+          "descrizione_completa": "Liquid hand soap, to keep in the bathroom and the kitchen. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -566,7 +566,7 @@
       "categoria": "singoli-persona",
       "prezzo_centesimi": 390,
       "descrizione": "Shampoo per uso quotidiano.",
-      "descrizione_completa": "Shampoo per uso quotidiano.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Shampoo per uso quotidiano, adatto al lavaggio frequente. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧴",
       "visibile": true,
@@ -574,7 +574,7 @@
         "en": {
           "nome": "Shampoo",
           "descrizione": "Shampoo for daily use.",
-          "descrizione_completa": "Shampoo for daily use.\nYou can add it to your custom box."
+          "descrizione_completa": "Shampoo for daily use, suitable for frequent washing. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -585,7 +585,7 @@
       "categoria": "singoli-persona",
       "prezzo_centesimi": 1190,
       "descrizione": "Crocchette per gatto adulto.",
-      "descrizione_completa": "Crocchette per gatto adulto.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Crocchette per gatto adulto, in confezione da 1,5 kg. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🧴",
       "visibile": true,
@@ -593,7 +593,7 @@
         "en": {
           "nome": "Cat kibble 1.5 kg",
           "descrizione": "Kibble for adult cats.",
-          "descrizione_completa": "Kibble for adult cats.\nYou can add it to your custom box."
+          "descrizione_completa": "Kibble for adult cats, in a 1.5 kg pack. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -604,7 +604,7 @@
       "categoria": "singoli-dispensa",
       "prezzo_centesimi": 450,
       "descrizione": "Mele essiccate in busta sottovuoto.",
-      "descrizione_completa": "Mele essiccate in busta sottovuoto.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Mele essiccate in busta sottovuoto da 100 g, ottime per colazione e merenda. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🥫",
       "visibile": true,
@@ -612,7 +612,7 @@
         "en": {
           "nome": "Dried apples 100 g",
           "descrizione": "Dried apples in a vacuum bag.",
-          "descrizione_completa": "Dried apples in a vacuum bag.\nYou can add it to your custom box."
+          "descrizione_completa": "Dried apples in a 100 g vacuum bag, great for breakfast and snacks. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -623,7 +623,7 @@
       "categoria": "singoli-dispensa",
       "prezzo_centesimi": 390,
       "descrizione": "Pomodori essiccati in busta sottovuoto.",
-      "descrizione_completa": "Pomodori essiccati in busta sottovuoto.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Pomodori essiccati in busta sottovuoto da 100 g, per condire e per cucinare. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🥫",
       "visibile": true,
@@ -631,7 +631,7 @@
         "en": {
           "nome": "Dried tomatoes 100 g",
           "descrizione": "Dried tomatoes in a vacuum bag.",
-          "descrizione_completa": "Dried tomatoes in a vacuum bag.\nYou can add it to your custom box."
+          "descrizione_completa": "Dried tomatoes in a 100 g vacuum bag, for seasoning and cooking. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -642,7 +642,7 @@
       "categoria": "singoli-dispensa",
       "prezzo_centesimi": 350,
       "descrizione": "Legumi secchi in confezione sottovuoto.",
-      "descrizione_completa": "Legumi secchi in confezione sottovuoto.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Legumi secchi in confezione sottovuoto da 500 g, facili da conservare. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🥫",
       "visibile": true,
@@ -650,7 +650,7 @@
         "en": {
           "nome": "Vacuum-packed pulses 500 g",
           "descrizione": "Dried pulses in a vacuum pack.",
-          "descrizione_completa": "Dried pulses in a vacuum pack.\nYou can add it to your custom box."
+          "descrizione_completa": "Dried pulses in a 500 g vacuum pack, easy to store. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     },
@@ -661,7 +661,7 @@
       "categoria": "singoli-dispensa",
       "prezzo_centesimi": 790,
       "descrizione": "Caffe' in grani, miscela da 500 g.",
-      "descrizione_completa": "Caffe' in grani, miscela da 500 g.\nPuoi aggiungerlo al tuo box personalizzato.",
+      "descrizione_completa": "Caffe' in grani, miscela da 500 g, per il caffe' di ogni giorno. Puoi aggiungerlo al tuo box personalizzato e riceverlo insieme agli altri prodotti che scegli. Contenuto e marchi indicativi, da confermare.",
       "immagine": "",
       "icona": "🥫",
       "visibile": true,
@@ -669,7 +669,7 @@
         "en": {
           "nome": "Coffee beans 500 g",
           "descrizione": "Coffee beans, 500 g blend.",
-          "descrizione_completa": "Coffee beans, 500 g blend.\nYou can add it to your custom box."
+          "descrizione_completa": "Coffee beans, 500 g blend, for your everyday coffee. You can add it to your custom box and receive it together with the other products you choose. Contents and brands are indicative and to be confirmed."
         }
       }
     }
