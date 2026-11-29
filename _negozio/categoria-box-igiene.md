@@ -3,6 +3,6 @@ layout: negozio-categoria
 title: "Box Igiene Persona"
 cid: box-igiene
 permalink: /negozio/categoria/box-igiene/
-description: "Sapone, shampoo, dentifricio e igiene quotidiana."
+description: "Cerchi box ricorrenti di igiene personale? Sei nel posto giusto: acquista sapone, shampoo e dentifricio in abbonamento, consegna a casa."
 ref: shop-cat-box-igiene
 ---

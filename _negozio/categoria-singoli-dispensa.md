@@ -3,6 +3,6 @@ layout: negozio-categoria
 title: "Componi: Dispensa e Cucina"
 cid: singoli-dispensa
 permalink: /negozio/categoria/singoli-dispensa/
-description: "Scegli i singoli prodotti da dispensa e crea il tuo box."
+description: "Cerchi box ricorrenti per dispensa e cucina? Sei nel posto giusto: acquista i singoli prodotti, componi il tuo box e ricevilo in abbonamento."
 ref: shop-cat-singoli-dispensa
 ---
