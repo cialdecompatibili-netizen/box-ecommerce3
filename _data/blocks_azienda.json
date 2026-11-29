@@ -3,12 +3,12 @@
     "id": "chi",
     "nome": "Chi siamo",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Titolo della presentazione</h2><p class=\"gc-lead\">Chi siete, cosa fate e per chi.</p><p>Un paragrafo in più su come lavorate.</p></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">Chi siamo</p><h2 class=\"gc-h2\">Box Ricorrenti: le cose di casa, in abbonamento</h2><p class=\"gc-lead\">Raccogliamo in box i prodotti di consumo che si usano ogni giorno, cos&igrave; non devi ricordarti di ricomprarli.</p><p>Puoi scegliere un box pronto per casa, igiene, cucina, animali o ufficio, oppure comporre il tuo con i prodotti singoli. Dopo l&#39;ordine concordiamo con te la frequenza di consegna: mensile, ogni 2 mesi o trimestrale.</p></div></section></div>"
   },
   {
     "id": "principi",
     "nome": "Principi",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">Come ci comportiamo</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>Primo principio</b><p>Descrizione breve.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Secondo principio</b><p>Descrizione breve.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Terzo principio</b><p>Descrizione breve.</p></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">Come lavoriamo</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>Scegli tu</b><p>Il box, i prodotti, le quantit&agrave; e la frequenza: decidi tu cosa ricevere e ogni quanto.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Niente sorprese</b><p>Contenuto e marchi dei box sono indicativi: li confermiamo con te prima della consegna.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Ti rispondiamo</b><p>Per dubbi o cambi di programma scrivici dalla pagina contatti: ti rispondiamo appena possibile.</p></div></div></div></section></div>"
   }
 ]

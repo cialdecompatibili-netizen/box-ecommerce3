@@ -3,12 +3,12 @@
     "id": "chi",
     "nome": "About us",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">About us</p><h2 class=\"gc-h2\">Title of the introduction</h2><p class=\"gc-lead\">Who you are, what you do and for whom.</p><p>One more paragraph about how you work.</p></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">About us</p><h2 class=\"gc-h2\">Box Ricorrenti: everyday home essentials, on subscription</h2><p class=\"gc-lead\">We gather everyday consumables into boxes, so you do not have to remember to buy them again.</p><p>You can pick a ready-made box for home, personal care, kitchen, pets or office, or build your own with single products. After your order we agree the delivery frequency with you: monthly, every 2 months or quarterly.</p></div></section></div>"
   },
   {
     "id": "principi",
     "nome": "Principles",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">How we behave</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>First principle</b><p>Short description.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Second principle</b><p>Short description.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Third principle</b><p>Short description.</p></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">How we work</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>You choose</b><p>The box, the products, the quantities and the frequency: you decide what to receive and how often.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>No surprises</b><p>Box contents and brands are indicative: we confirm them with you before delivery.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>We reply</b><p>For questions or changes of plan, write to us from the contact page: we reply as soon as we can.</p></div></div></div></section></div>"
   }
 ]
